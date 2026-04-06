@@ -1,0 +1,21 @@
+{
+  "name": "taller-jest-integracion",
+  "version": "1.0.0",
+  "description": "Taller pruebas de integración con Jest",
+  "main": "index.js",
+  "scripts": {
+  "test": "jest"
+},
+  "author": "Julian",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.3.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
